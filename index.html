@@ -1,0 +1,226 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>关于合作意向调查的通知</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            margin-top: 20px;
+        }
+
+        .header {
+            background-image: url('https://picsum.photos/600/300');
+            background-size: cover;
+            background-position: center;
+            height: 200px;
+            position: relative;
+            border-top-left-radius: 8px;
+            border-top-right-radius: 8px;
+        }
+
+        .header-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: rgba(0, 0, 0, 0.5);
+            padding: 20px;
+        }
+
+        .header h1 {
+            color: white;
+            font-size: 24px;
+            margin: 0;
+        }
+
+        .content {
+            padding: 20px;
+        }
+
+        p {
+            color: #666;
+            font-size: 16px;
+            line-height: 1.6;
+            margin-bottom: 15px;
+        }
+
+        .info {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin-bottom: 20px;
+        }
+
+        .info-item {
+            display: flex;
+            align-items: center;
+        }
+
+        .info-item i {
+            margin-right: 10px;
+            color: #999;
+        }
+
+        h2 {
+            color: #333;
+            font-size: 20px;
+            margin-bottom: 15px;
+        }
+
+        ul {
+            color: #666;
+            font-size: 16px;
+            line-height: 1.6;
+            margin-bottom: 15px;
+            padding-left: 20px;
+        }
+
+        .toggle {
+            cursor: pointer;
+            color: #666;
+            display: flex;
+            align-items: center;
+        }
+
+        .toggle i {
+            margin-right: 10px;
+        }
+
+        .toggle-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s;
+        }
+
+        input[type="checkbox"]:checked~.toggle-content {
+            max-height: 200px;
+        }
+
+        .footer {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 20px;
+            border-top: 1px solid #eee;
+            padding-top: 20px;
+        }
+
+        .social-icons {
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        .social-icons a {
+            margin: 0 10px;
+            color: #999;
+            font-size: 20px;
+            transition: color 0.3s;
+        }
+
+        .social-icons a:hover {
+            color: #333;
+        }
+
+        .positive {
+            color: green;
+        }
+
+        .negative {
+            color: red;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            body {
+                background-color: #1a202c;
+            }
+
+            .container {
+                background-color: #2d3748;
+                color: white;
+            }
+
+            p,
+            ul {
+                color: #a0aec0;
+            }
+
+            h1,
+            h2 {
+                color: white;
+            }
+
+            .info-item i {
+                color: #a0aec0;
+            }
+
+            .footer {
+                border-top: 1px solid #4a5568;
+            }
+
+            .social-icons a {
+                color: #a0aec0;
+            }
+
+            .social-icons a:hover {
+                color: white;
+            }
+
+            .positive {
+                color: lightgreen;
+            }
+
+            .negative {
+                color: salmon;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="header-overlay">
+                <h1>关于合作意向调查的通知</h1>
+            </div>
+        </div>
+        <div class="content">
+            <p>【B列】：</p>
+            <p>【D列】 经理，您好！感谢贵公司自【C列】备案以来，对我公司的支持和配合，为促进双方更好的合作，现就双方合作意向进行调查。请贵司收到该函后及时回复合作意向，我公司将根据贵司回复及时处理。</p>
+            <br>
+            <h2>回复须知</h2>
+            <p>请贵司以邮件形式回复，邮件正文建议为：</p>
+            <ul>
+            	<p><span class="positive">【B列】有意向继续合作。</span><br>
+            		或<br>
+            		<span class="negative">【B列】无意向继续合作。</span>
+            	</p>
+                <li>若7天内（2025年4月30日前）未回复即视为<span class="negative">无意向继续合作</span>，我公司将暂停贵司投标资格。</li>
+            </ul>
+
+            <div class="footer">
+                <p>山东****实业有限公司</p>
+                <p>2025年4月23日</p>
+            </div>
+
+ 		<p style="color:#bdc3c7; font-size:13px; line-height:1.5">
+                        工程部<br>
+                        地址 山东省滨州市邹平市<br>
+			邮箱 wq@163.com<br>
+                        电话 12345678912<br>
+                </p>
+        </div>
+    </div>
+</body>
+</html>
